@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="PlayerViewUpdated" src="project://database/Assets/UI/PlayerViewUpdated.uxml?fileID=9197481963319205126&amp;guid=42436602946a3d3478f98211573acca6&amp;type=3#PlayerViewUpdated" />
+    <Style src="project://database/Assets/UI/PlayerView.uss?fileID=7433441132597879392&amp;guid=5e45724784a2a6e45ac402ef57ec6433&amp;type=3#PlayerView" />
+    <ui:VisualElement name="player2" style="align-self: flex-end; position: absolute; width: 200px; min-height: 50px; left: 2072px;">
+        <ui:Instance template="PlayerViewUpdated" name="PlayerViewUpdated" />
+    </ui:VisualElement>
+    <ui:VisualElement name="player1">
+        <ui:Instance template="PlayerViewUpdated" name="PlayerViewUpdated" />
+    </ui:VisualElement>
+</ui:UXML>

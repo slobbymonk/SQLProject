@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/PlayerView.uss?fileID=7433441132597879392&amp;guid=5e45724784a2a6e45ac402ef57ec6433&amp;type=3#PlayerView" />
+    <ui:VisualElement name="PlayerPanel" style="flex-grow: 1; background-color: rgb(168, 168, 168); position: absolute; height: 88px; width: 200px; left: 10px; top: 10px; right: auto; bottom: auto; min-height: 50px; border-top-left-radius: 14px; border-bottom-left-radius: 14px; border-top-right-radius: 14px; border-bottom-right-radius: 14px;">
+        <ui:Label tabindex="-1" text="BLACK" display-tooltip-when-elided="true" style="font-size: 24px;" />
+        <ui:Label tabindex="-1" text="Score:" display-tooltip-when-elided="true" name="ScoreText" style="top: -11px; -unity-font-style: bold;" />
+        <ui:Label tabindex="-1" text="Score" display-tooltip-when-elided="true" name="scoreWhiteText" style="top: -42px; left: 49px; -unity-font-style: normal;" />
+        <ui:Label tabindex="-1" text="Turns Left:" display-tooltip-when-elided="true" name="ScoreText" style="top: -51px; -unity-font-style: bold;" />
+        <ui:Label tabindex="-1" text="Turns" display-tooltip-when-elided="true" name="turnWhiteText" style="top: -83px; left: 84px; -unity-font-style: normal;" />
+    </ui:VisualElement>
+</ui:UXML>

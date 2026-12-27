@@ -1,0 +1,16 @@
+{
+    "name": "Hex.Model",
+    "rootNamespace": "",
+    "references": [
+        "GUID:26584a55e5c45ee45bfaf3f16c243823"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

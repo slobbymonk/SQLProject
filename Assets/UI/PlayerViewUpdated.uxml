@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="PlayerPanel" style="flex-grow: 1; background-color: rgb(168, 168, 168); position: absolute; height: 192px; width: 400px; left: 10px; top: 10px; right: auto; bottom: auto; min-height: 50px; border-top-left-radius: 14px; border-bottom-left-radius: 14px; border-top-right-radius: 14px; border-bottom-right-radius: 14px; font-size: 51px;">
+        <ui:Label tabindex="-1" text="BLACK" display-tooltip-when-elided="true" style="font-size: 55px;" />
+        <ui:Label tabindex="-1" text="Score:" display-tooltip-when-elided="true" name="ScoreText" style="top: -11px; -unity-font-style: bold;" />
+        <ui:Label tabindex="-1" text="1" display-tooltip-when-elided="true" name="scoreBlackText" style="top: -90px; left: 172px; -unity-font-style: normal;" />
+        <ui:Label tabindex="-1" text="Turns Left:" display-tooltip-when-elided="true" name="ScoreText" style="top: -115px; -unity-font-style: bold;" />
+        <ui:Label tabindex="-1" text="1" display-tooltip-when-elided="true" name="scoreBlackText" style="top: -190px; left: 303px; -unity-font-style: normal;" />
+    </ui:VisualElement>
+</ui:UXML>

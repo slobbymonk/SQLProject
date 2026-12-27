@@ -1,0 +1,17 @@
+{
+    "name": "Hex.Tester",
+    "rootNamespace": "",
+    "references": [
+        "GUID:a86def7f4c1d5f344aea790a1f9da5e2",
+        "GUID:af5fc8d4c87d8e749a0a00843cd80e5d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

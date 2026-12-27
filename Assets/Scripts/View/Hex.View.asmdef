@@ -1,0 +1,17 @@
+{
+    "name": "Hex.View",
+    "rootNamespace": "",
+    "references": [
+        "GUID:af5fc8d4c87d8e749a0a00843cd80e5d",
+        "GUID:1030b6dd4ef372b4885c1dd75d3fc96c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
